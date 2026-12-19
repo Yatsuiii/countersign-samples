@@ -1,0 +1,13 @@
+case_id,heart_rate_bpm,spo2_pct,resp_rate
+case_01,104,94,12
+case_02,96,94,14
+case_03,102,95,18
+case_04,105,97,17
+case_05,80,97,13
+case_06,71,97,20
+case_07,99,96,12
+case_08,68,97,18
+case_09,64,98,19
+case_10,93,94,15
+case_11,58,94,17
+case_12,89,95,14

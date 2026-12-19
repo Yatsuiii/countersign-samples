@@ -1,0 +1,15 @@
+<h2>Acceptance Criteria</h2>
+<table><tbody>
+<tr><th>Requirement ID</th><th>Parameter</th><th>CSV Column</th><th>Min</th><th>Max</th><th>Unit</th><th>Min Samples</th><th>Applies To</th></tr>
+<tr><td>REQ-PWR-01</td><td>Battery life per charge</td><td>battery_hours</td><td>24</td><td></td><td>h</td><td>5</td><td>battery*.csv</td></tr>
+<tr><td>REQ-TMP-03</td><td>Skin contact temperature</td><td>skin_temp_c</td><td>30</td><td>41</td><td>C</td><td>5</td><td>battery*.csv</td></tr>
+<tr><td>REQ-LAT-02</td><td>Alarm latency</td><td>latency_ms</td><td></td><td>250</td><td>ms</td><td>20</td><td>alarm_latency*.csv</td></tr>
+</tbody></table>
+<h2>Software change regression limits</h2>
+<table><tbody>
+<tr><th>Parameter</th><th>Value</th></tr>
+<tr><td>Max Timing Shift (ms)</td><td>20</td></tr>
+<tr><td>Max Gain Deviation (%)</td><td>5</td></tr>
+<tr><td>Min Output Correlation</td><td>0.95</td></tr>
+<tr><td>Max Column Delta (%)</td><td>2</td></tr>
+</tbody></table>
