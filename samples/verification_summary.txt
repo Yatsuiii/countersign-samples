@@ -1,4 +1,4 @@
 Verification summary (synthetic sample)
 Device: wearable patch, firmware 2.3.0
 Scope: battery life, alarm latency, vitals algorithm regression
-Prepared for the Countersign sample evidence pack. Not a real device record.
+Prepared for the Counterfoil sample evidence pack. Not a real device record.
